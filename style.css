@@ -1,0 +1,274 @@
+body{
+    background-image: url("web.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+    h1{
+    color: rgb(155, 4, 4);
+    text-align: start;
+}
+.container{
+    margin:200px;
+    color:white;
+    text-align: center;
+
+}
+#lang{
+    position: absolute;
+    top:10px;
+   right: 10px;
+   padding: 0px 0px 10px 20px;
+
+}
+#head{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+}
+#email{
+    background-color: black;
+    color: white;
+    top: 10px;
+    height: 10px;
+}
+button{
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    padding:5px 10px ;
+}
+#b{
+    background-color: red;
+    color: white;
+   position: absolute;
+   top:10px;
+   right: 10px;
+   padding: 10px 20px;
+
+}
+#lang{
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 20px;
+    right: 100px;
+}
+#now
+{
+  color:white;
+   
+}
+.image
+{
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    overflow-x: auto;
+}
+.image::-webkit-scrollbar{
+    display: none;
+}
+.img{
+    margin:5px
+}
+#num1
+{
+    position: absolute;
+    top:850px;
+    left: 25px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+}
+   
+#num2{
+    position: absolute;
+    top:850px;
+    left:210px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+   
+}
+#num3{
+    position: absolute;
+    top:850px;
+    left:400px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+    
+}
+#num4{
+    position: absolute;
+    top:850px;
+    left:590px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+    
+
+}
+#num5{
+    position: absolute;
+    top:850px;
+    left:780px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+    
+
+}
+#num6{
+    position: absolute;
+    top:850px;
+    left:970px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+    
+
+}
+
+#num7{
+    position: absolute;
+    top:850px;
+    left:1160px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+    
+
+}
+
+#num8{
+    position: absolute;
+    top:850px;
+    left:1350px;
+    color: black;
+    font-size:80px;
+    -webkit-text-stroke: 2px aliceblue;
+    text-shadow: 5px;
+    
+
+}
+
+
+img:hover{
+    transform: scale(0.9);
+}
+
+#more{
+    color: white;
+}
+.box{
+    color: white;
+    width: 550px;
+    height: 240px;
+    background-color: rgb(55, 14, 84);
+    border-radius: 20px;
+   margin: 40px;
+   font-size: 25px;
+}
+.boxes{
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+  }
+#tv{
+    position:absolute;
+    top:1300px;
+    left: 300px;
+}
+#arrow{
+    position: absolute;
+    top:1310px;
+    left: 650px;
+}
+#torch{
+     position: absolute;
+    top:1310px;
+    left: 1000px;
+}
+#profile{
+     position: absolute;
+    top:1310px;
+    left: 1380px;
+}
+.desc {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+}
+
+
+
+
+.answer {
+  list-style:none;
+    padding:20px;
+    cursor:pointer;
+    background-color: rgb(50, 49, 49);
+    position:relative;
+    font-size: larger;
+    width: 1040px;
+    margin: 0px 0px 20px 210px;
+    color:white;
+
+}
+.summary {
+  list-style:none;
+    padding:20px;
+    cursor:pointer;
+    background-color: rgb(50, 49, 49);
+    position:relative;
+    font-size: larger;
+    width: 1040px;
+    margin: 0px 0px 20px 210px;
+    color:white;
+
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+#mat{
+    color: white;
+    text-align: center;
+}
+#email1{
+    background-color: black;
+     border-radius: 2px;
+    width: 500px;
+    height: 30px;
+    margin-left: 130px;
+   
+}
+.footer{
+    color: white;
+    
+
+}
+#lang1{
+    color:white;
+    background-color: black;
+    position: absolute;
+    top:2490px;
+    left:60px ;
+}
+.desc summary::after{
+    content: "+";
+    position: absolute;
+    right: 5px;
+    font-size: 20px;
+    transition: transform 0.3s;
+}
